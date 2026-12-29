@@ -1,6 +1,7 @@
 /*******************************************
 Statement - Print Hello World
-Programmer - Vineet Choudhary
+Programmer - Ayusa Paudel
+
 Written For - http://developerinsider.in
 ********************************************/
 
